@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Designers Hero — Premium Digital Designs for Creators</title>
+<meta name="description" content="Designers Hero is a premium digital design marketplace offering YouTube thumbnails, gaming logos, stream overlays, business cards, posters, banners and custom graphics.">
+<meta name="keywords" content="digital designs, youtube thumbnails, gaming logos, stream overlays, business cards, design store">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- Scroll progress bar -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- Loading screen -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-mark">DH</div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="navbar" id="navbar">
+  <nav class="nav-container">
+    <a href="#home" class="logo">Designers<span>Hero</span></a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#services" class="nav-link">Services</a></li>
+      <li><a href="#store" class="nav-link">Store</a></li>
+      <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+      <li><a href="#pricing" class="nav-link">Pricing</a></li>
+      <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+      <li><a href="#faq" class="nav-link">FAQ</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+
+    <a href="#request" class="btn btn-primary btn-sm nav-cta">Request Design</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true">
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <div class="aurora aurora-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Floating shapes -->
+  <div class="float-shapes" aria-hidden="true">
+    <span class="shape shape-1"></span>
+    <span class="shape shape-2"></span>
+    <span class="shape shape-3"></span>
+    <span class="shape shape-4"></span>
+    <span class="shape shape-5"></span>
+  </div>
+
+  <div class="hero-content reveal">
+    <p class="eyebrow">Premium Digital Designs for Creators</p>
+    <h1 class="hero-title">Professional Digital Designs That Make You <span class="text-gradient">Stand Out</span></h1>
+    <p class="hero-desc">From scroll-stopping thumbnails to brand-defining logos — Designers Hero crafts premium visual assets for creators, gamers, and businesses who refuse to look ordinary.</p>
+
+    <div class="hero-actions">
+      <a href="#store" class="btn btn-primary btn-lg ripple">Explore Designs</a>
+      <a href="#request" class="btn btn-outline btn-lg ripple">Request Custom Design</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-number" data-count="12500">0</span>
+        <span class="stat-label">Designs Delivered</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-count="4800">0</span>
+        <span class="stat-label">Happy Creators</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-count="98">0</span>
+        <span class="stat-label">% Satisfaction</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-count="24">0</span>
+        <span class="stat-label">Hr Avg Delivery</span>
+      </div>
+    </div>
+  </div>
+
+  <a href="#services" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</section>
+
+<!-- ===================== SERVICES ===================== -->
+<section class="section" id="services">
+  <div class="container">
+    <p class="section-eyebrow reveal">What We Offer</p>
+    <h2 class="section-title reveal">Featured Services</h2>
+    <p class="section-sub reveal">Hand-crafted design categories built for the platforms creators actually use.</p>
+
+    <div class="services-grid">
+
+      <article class="service-card reveal">
+        <div class="service-img"><img src="https://picsum.photos/seed/thumb1/600/400" alt="YouTube thumbnail design example" loading="lazy"></div>
+        <div class="service-body">
+          <h3>YouTube Thumbnails</h3>
+          <p>High-CTR thumbnails engineered to stop the scroll and win the click.</p>
+          <div class="service-foot">
+            <span class="price">From $15</span>
+            <a href="#store" class="btn btn-mini">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-img"><img src="https://picsum.photos/seed/gaminglogo/600/400" alt="Gaming logo design example" loading="lazy"></div>
+        <div class="service-body">
+          <h3>Gaming Logos</h3>
+          <p>Bold, mascot-driven logos that give your channel instant identity.</p>
+          <div class="service-foot">
+            <span class="price">From $25</span>
+            <a href="#store" class="btn btn-mini">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-img"><img src="https://picsum.photos/seed/overlay1/600/400" alt="Stream overlay design example" loading="lazy"></div>
+        <div class="service-body">
+          <h3>Stream Overlays</h3>
+          <p>Full overlay kits — webcam frames, alerts and panels in one cohesive style.</p>
+          <div class="service-foot">
+            <span class="price">From $40</span>
+            <a href="#store" class="btn btn-mini">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-img"><img src="https://picsum.photos/seed/bizcard1/600/400" alt="Business card design example" loading="lazy"></div>
+        <div class="service-body">
+          <h3>Business Cards</h3>
+          <p>Print-ready cards that make a sharp first impression, front and back.</p>
+          <div class="service-foot">
+            <span class="price">From $20</span>
+            <a href="#store" class="btn btn-mini">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-img"><img src="https://picsum.photos/seed/poster1/600/400" alt="Poster design example" loading="lazy"></div>
+        <div class="service-body">
+          <h3>Posters</h3>
+          <p>Event and promo posters with striking typography and layout.</p>
+          <div class="service-foot">
+            <span class="price">From $18</span>
+            <a href="#store" class="btn btn-mini">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-img"><img src="https://picsum.photos/seed/banner1/600/400" alt="Banner design example" loading="lazy"></div>
+        <div class="service-body">
+          <h3>Banners</h3>
+          <p>Channel art and web banners sized perfectly for every platform.</p>
+          <div class="service-foot">
+            <span class="price">From $14</span>
+            <a href="#store" class="btn btn-mini">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-img"><img src="https://picsum.photos/seed/social1/600/400" alt="Social media post design example" loading="lazy"></div>
+        <div class="service-body">
+          <h3>Social Media Posts</h3>
+          <p>On-brand post templates for Instagram, X and TikTok that drive engagement.</p>
+          <div class="service-foot">
+            <span class="price">From $10</span>
+            <a href="#store" class="btn btn-mini">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="service-img"><img src="https://picsum.photos/seed/custom1/600/400" alt="Custom graphic design example" loading="lazy"></div>
+        <div class="service-body">
+          <h3>Custom Graphics</h3>
+          <p>Got something unique in mind? We design it from a blank canvas.</p>
+          <div class="service-foot">
+            <span class="price">From $30</span>
+            <a href="#request" class="btn btn-mini">Buy Now</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== DESIGN STORE ===================== -->
+<section class="section section-alt" id="store">
+  <div class="container">
+    <p class="section-eyebrow reveal">The Marketplace</p>
+    <h2 class="section-title reveal">Design Store</h2>
+    <p class="section-sub reveal">Browse ready-made designs, filter by category, and check out instantly.</p>
+
+    <div class="store-controls reveal">
+      <div class="search-box">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.3-4.3"/></svg>
+        <input type="search" id="searchInput" placeholder="Search designs (e.g. logo, thumbnail...)" aria-label="Search designs">
+      </div>
+
+      <div class="filter-row" id="filterRow">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="logo">Logo</button>
+        <button class="filter-btn" data-filter="thumbnail">Thumbnail</button>
+        <button class="filter-btn" data-filter="banner">Banner</button>
+        <button class="filter-btn" data-filter="business-card">Business Card</button>
+        <button class="filter-btn" data-filter="gaming">Gaming</button>
+        <button class="filter-btn" data-filter="social">Social Media</button>
+      </div>
+    </div>
+
+    <div class="product-grid" id="productGrid"><!-- injected by JS --></div>
+    <p class="no-results" id="noResults" hidden>No designs match your search. Try another keyword or filter.</p>
+  </div>
+</section>
+
+<!-- ===================== CUSTOM REQUEST ===================== -->
+<section class="section" id="request">
+  <div class="container container-narrow">
+    <p class="section-eyebrow reveal">Got Something Specific?</p>
+    <h2 class="section-title reveal">Request a Custom Design</h2>
+    <p class="section-sub reveal">Tell us what you need and our designers will get back to you with a quote.</p>
+
+    <form class="glass-card request-form reveal" id="requestForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" name="fullName" required placeholder="Jordan Lee">
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required placeholder="jordan@email.com">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="whatsapp">WhatsApp Number</label>
+          <input type="tel" id="whatsapp" name="whatsapp" required placeholder="+1 555 123 4567">
+        </div>
+        <div class="form-group">
+          <label for="designType">Design Type</label>
+          <select id="designType" name="designType" required>
+            <option value="" disabled selected>Select a design type</option>
+            <option>YouTube Thumbnail</option>
+            <option>Gaming Logo</option>
+            <option>Stream Overlay</option>
+            <option>Business Card</option>
+            <option>Poster</option>
+            <option>Banner</option>
+            <option>Social Media Post</option>
+            <option>Custom Graphic</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="budget">Budget (USD)</label>
+          <select id="budget" name="budget" required>
+            <option value="" disabled selected>Select a budget range</option>
+            <option>$10 – $25</option>
+            <option>$25 – $50</option>
+            <option>$50 – $100</option>
+            <option>$100+</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="delivery">Delivery Time</label>
+          <select id="delivery" name="delivery" required>
+            <option value="" disabled selected>Select delivery time</option>
+            <option>24 Hours (Rush)</option>
+            <option>2–3 Days</option>
+            <option>1 Week</option>
+            <option>Flexible</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="description">Project Description</label>
+        <textarea id="description" name="description" rows="4" required placeholder="Describe colors, style, references, and anything else we should know..."></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="fileUpload">Reference Files (optional)</label>
+        <div class="file-upload" id="fileUploadWrap">
+          <input type="file" id="fileUpload" name="fileUpload" multiple>
+          <span id="fileUploadLabel">Click to upload or drag files here</span>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-lg ripple form-submit">Submit Request</button>
+
+      <p class="form-success" id="formSuccess" hidden>✅ Thank you! We will contact you soon.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== PORTFOLIO ===================== -->
+<section class="section section-alt" id="portfolio">
+  <div class="container">
+    <p class="section-eyebrow reveal">Our Work</p>
+    <h2 class="section-title reveal">Portfolio</h2>
+    <p class="section-sub reveal">A snapshot of recent projects across logos, overlays, and thumbnails.</p>
+
+    <div class="masonry" id="masonryGrid">
+      <div class="masonry-item reveal"><img src="https://picsum.photos/seed/port1/500/650" alt="Portfolio piece: gaming brand identity" loading="lazy"><div class="masonry-overlay"><span>Gaming Brand Identity</span></div></div>
+      <div class="masonry-item reveal"><img src="https://picsum.photos/seed/port2/500/400" alt="Portfolio piece: stream overlay kit" loading="lazy"><div class="masonry-overlay"><span>Stream Overlay Kit</span></div></div>
+      <div class="masonry-item reveal"><img src="https://picsum.photos/seed/port3/500/700" alt="Portfolio piece: poster series" loading="lazy"><div class="masonry-overlay"><span>Event Poster Series</span></div></div>
+      <div class="masonry-item reveal"><img src="https://picsum.photos/seed/port4/500/420" alt="Portfolio piece: thumbnail set" loading="lazy"><div class="masonry-overlay"><span>Thumbnail Set</span></div></div>
+      <div class="masonry-item reveal"><img src="https://picsum.photos/seed/port5/500/600" alt="Portfolio piece: logo design" loading="lazy"><div class="masonry-overlay"><span>Esports Logo</span></div></div>
+      <div class="masonry-item reveal"><img src="https://picsum.photos/seed/port6/500/450" alt="Portfolio piece: social media kit" loading="lazy"><div class="masonry-overlay"><span>Social Media Kit</span></div></div>
+      <div class="masonry-item reveal"><img src="https://picsum.photos/seed/port7/500/680" alt="Portfolio piece: business card set" loading="lazy"><div class="masonry-overlay"><span>Business Card Set</span></div></div>
+      <div class="masonry-item reveal"><img src="https://picsum.photos/seed/port8/500/430" alt="Portfolio piece: channel banner" loading="lazy"><div class="masonry-overlay"><span>Channel Banner</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== WHY CHOOSE US ===================== -->
+<section class="section" id="why">
+  <div class="container">
+    <p class="section-eyebrow reveal">The Difference</p>
+    <h2 class="section-title reveal">Why Choose Us</h2>
+
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon">⚡</div>
+        <h3>Fast Delivery</h3>
+        <p>Most orders delivered within 24–48 hours, no shortcuts on quality.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">💎</div>
+        <h3>High Quality</h3>
+        <p>Every asset is crafted by vetted designers and reviewed before delivery.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">💰</div>
+        <h3>Affordable Prices</h3>
+        <p>Premium results without the premium agency price tag.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🔄</div>
+        <h3>Unlimited Revisions</h3>
+        <p>We refine until the design feels exactly right — no extra charge.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🛟</div>
+        <h3>24/7 Support</h3>
+        <p>Real humans on chat and WhatsApp, around the clock.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="section section-alt" id="testimonials">
+  <div class="container">
+    <p class="section-eyebrow reveal">Social Proof</p>
+    <h2 class="section-title reveal">What Creators Say</h2>
+
+    <div class="testimonial-grid">
+
+      <article class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"My click-through rate jumped almost overnight after switching to their thumbnails. Worth every dollar."</p>
+        <div class="testimonial-author">
+          <img src="https://picsum.photos/seed/avatar1/80/80" alt="Portrait of Maya R." loading="lazy">
+          <div><strong>Maya R.</strong><span>YouTube Creator</span></div>
+        </div>
+      </article>
+
+      <article class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"The gaming logo they made became the entire identity of my brand. Couldn't be happier."</p>
+        <div class="testimonial-author">
+          <img src="https://picsum.photos/seed/avatar2/80/80" alt="Portrait of Devon K." loading="lazy">
+          <div><strong>Devon K.</strong><span>Twitch Streamer</span></div>
+        </div>
+      </article>
+
+      <article class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Fast turnaround, clear communication, and the overlay kit looks incredibly professional on stream."</p>
+        <div class="testimonial-author">
+          <img src="https://picsum.photos/seed/avatar3/80/80" alt="Portrait of Priya S." loading="lazy">
+          <div><strong>Priya S.</strong><span>Content Studio Owner</span></div>
+        </div>
+      </article>
+
+      <article class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Ordered business cards for my agency and the print files were flawless, ready to send straight to the printer."</p>
+        <div class="testimonial-author">
+          <img src="https://picsum.photos/seed/avatar4/80/80" alt="Portrait of Lucas M." loading="lazy">
+          <div><strong>Lucas M.</strong><span>Small Business Owner</span></div>
+        </div>
+      </article>
+
+      <article class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Three revisions later, the poster was exactly what I pictured. Patient team, great results."</p>
+        <div class="testimonial-author">
+          <img src="https://picsum.photos/seed/avatar5/80/80" alt="Portrait of Hana T." loading="lazy">
+          <div><strong>Hana T.</strong><span>Event Organizer</span></div>
+        </div>
+      </article>
+
+      <article class="testimonial-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Our social posts finally look cohesive across every platform. Engagement is visibly up."</p>
+        <div class="testimonial-author">
+          <img src="https://picsum.photos/seed/avatar6/80/80" alt="Portrait of Omar F." loading="lazy">
+          <div><strong>Omar F.</strong><span>Marketing Lead</span></div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PRICING ===================== -->
+<section class="section" id="pricing">
+  <div class="container">
+    <p class="section-eyebrow reveal">Plans</p>
+    <h2 class="section-title reveal">Pricing Plans</h2>
+    <p class="section-sub reveal">Simple pricing that scales from one-off designs to ongoing brand support.</p>
+
+    <div class="pricing-grid">
+
+      <div class="price-card reveal">
+        <h3>Basic</h3>
+        <p class="price-tag"><span>$15</span>/design</p>
+        <ul class="price-list">
+          <li>1 Design Concept</li>
+          <li>2 Revisions</li>
+          <li>3-Day Delivery</li>
+          <li>Source File Not Included</li>
+          <li>Email Support</li>
+        </ul>
+        <a href="#request" class="btn btn-outline ripple">Get Started</a>
+      </div>
+
+      <div class="price-card featured reveal">
+        <span class="badge">Most Popular</span>
+        <h3>Premium</h3>
+        <p class="price-tag"><span>$49</span>/design</p>
+        <ul class="price-list">
+          <li>3 Design Concepts</li>
+          <li>Unlimited Revisions</li>
+          <li>24-Hour Rush Delivery</li>
+          <li>All Source Files Included</li>
+          <li>Priority 24/7 Support</li>
+        </ul>
+        <a href="#request" class="btn btn-primary ripple">Get Started</a>
+      </div>
+
+      <div class="price-card reveal">
+        <h3>Standard</h3>
+        <p class="price-tag"><span>$29</span>/design</p>
+        <ul class="price-list">
+          <li>2 Design Concepts</li>
+          <li>5 Revisions</li>
+          <li>2-Day Delivery</li>
+          <li>Source Files Included</li>
+          <li>Priority Chat Support</li>
+        </ul>
+        <a href="#request" class="btn btn-outline ripple">Get Started</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ ===================== -->
+<section class="section section-alt" id="faq">
+  <div class="container container-narrow">
+    <p class="section-eyebrow reveal">Questions</p>
+    <h2 class="section-title reveal">Frequently Asked Questions</h2>
+
+    <div class="accordion" id="accordion">
+
+      <div class="accordion-item reveal">
+        <button class="accordion-header" aria-expanded="false">
+          <span>How fast can I get my design?</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>Most standard orders are delivered within 24–48 hours. Rush delivery is available on Premium plans for projects needed same-day.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-header" aria-expanded="false">
+          <span>How many revisions do I get?</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>Basic includes 2 revisions, Standard includes 5, and Premium includes unlimited revisions until you're fully satisfied.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-header" aria-expanded="false">
+          <span>Do I receive the source files?</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>Standard and Premium plans include layered source files (PSD/AI/Figma). Basic plan includes export-ready files only.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-header" aria-expanded="false">
+          <span>What payment methods do you accept?</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>We accept all major credit/debit cards, PayPal, and select regional payment methods at checkout.</p>
+        </div>
+      </div>
+
+      <div class="accordion-item reveal">
+        <button class="accordion-header" aria-expanded="false">
+          <span>Can I request something not listed in the store?</span>
+          <span class="accordion-icon">+</span>
+        </button>
+        <div class="accordion-panel">
+          <p>Absolutely. Use the Custom Design Request form and our team will scope a quote and timeline for you.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="section" id="contact">
+  <div class="container">
+    <p class="section-eyebrow reveal">Get In Touch</p>
+    <h2 class="section-title reveal">Contact Us</h2>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <a class="contact-row" href="mailto:hello@designershero.com">
+          <span class="contact-icon">✉️</span>
+          <div><strong>Email</strong><span>hello@designershero.com</span></div>
+        </a>
+        <a class="contact-row" href="https://wa.me/15551234567" target="_blank" rel="noopener">
+          <span class="contact-icon">💬</span>
+          <div><strong>WhatsApp</strong><span>+1 555 123 4567</span></div>
+        </a>
+        <a class="contact-row" href="https://instagram.com" target="_blank" rel="noopener">
+          <span class="contact-icon">📷</span>
+          <div><strong>Instagram</strong><span>@designershero</span></div>
+        </a>
+        <a class="contact-row" href="https://discord.com" target="_blank" rel="noopener">
+          <span class="contact-icon">🎮</span>
+          <div><strong>Discord</strong><span>discord.gg/designershero</span></div>
+        </a>
+        <div class="contact-row">
+          <span class="contact-icon">📍</span>
+          <div><strong>Location</strong><span>Remote-first studio, serving clients worldwide</span></div>
+        </div>
+
+        <a href="#request" class="btn btn-primary ripple" style="margin-top: 1rem;">Request a Quote</a>
+      </div>
+
+      <div class="map-placeholder reveal" role="img" aria-label="Map placeholder showing studio location">
+        <div class="map-pin">📍</div>
+        <span>Map preview unavailable — we work remotely, worldwide</span>
+      </div>
+    </div>
+
+    <div class="newsletter glass-card reveal">
+      <div>
+        <h3>Join the Newsletter</h3>
+        <p>Get fresh design freebies and discount codes in your inbox.</p>
+      </div>
+      <form id="newsletterForm" class="newsletter-form">
+        <input type="email" id="newsletterEmail" placeholder="you@email.com" required aria-label="Email for newsletter">
+        <button type="submit" class="btn btn-primary ripple">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="#home" class="logo">Designers<span>Hero</span></a>
+      <p>Premium digital designs for creators, gamers, and businesses worldwide.</p>
+      <div class="social-icons">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+        <a href="https://discord.com" target="_blank" rel="noopener" aria-label="Discord">🎮</a>
+        <a href="https://twitter.com" target="_blank" rel="noopener" aria-label="X / Twitter">🐦</a>
+        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube">▶️</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#store">Store</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Services</h4>
+      <a href="#services">YouTube Thumbnails</a>
+      <a href="#services">Gaming Logos</a>
+      <a href="#services">Stream Overlays</a>
+      <a href="#services">Business Cards</a>
+      <a href="#services">Custom Graphics</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#contact">Contact</a>
+      <a href="#request">Custom Request</a>
+      <a href="#testimonials">Reviews</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; <span id="year"></span> Designers Hero. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Floating action buttons: WhatsApp + Back to Top -->
+<div class="floating-actions">
+  <a href="https://wa.me/15551234567" target="_blank" rel="noopener" class="float-btn whatsapp-btn" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.27-1.38c1.45.79 3.08 1.21 4.77 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.84 14.06c-.25.7-1.45 1.34-2 1.43-.51.08-1.16.11-1.87-.12-.43-.14-.98-.32-1.69-.62-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07s.76-2.18 1.03-2.48c.27-.3.59-.37.79-.37.2 0 .39 0 .56.01.18.01.42-.07.66.5.25.6.84 2.07.91 2.22.07.15.12.33.02.53-.1.2-.15.32-.3.49-.15.17-.31.38-.45.51-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.48.13.66-.08.18-.2.76-.89.97-1.2.2-.3.4-.25.66-.15.27.1 1.71.81 2 .96.3.15.49.22.56.34.08.13.08.74-.17 1.43z"/>
+    </svg>
+    <span class="float-tooltip">Chat on WhatsApp</span>
+  </a>
+
+  <button class="float-btn back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 19V5"/><path d="M5 12l7-7 7 7"/>
+    </svg>
+    <span class="float-tooltip">Back to top</span>
+  </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
